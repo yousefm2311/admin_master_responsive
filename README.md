@@ -1,17 +1,58 @@
-# admin_master
+# Admin Master Responsive
 
-A new Flutter project.
+A responsive Flutter admin dashboard project focused on presenting management screens in a clean, adaptive interface.
+
+## Status
+
+Public portfolio candidate.
+
+## Features
+
+- Responsive admin dashboard layout
+- Flutter UI implementation for management screens
+- Reusable visual components
+- Mobile and large-screen friendly structure
+
+## Tech Stack
+
+- Flutter
+- Dart
+- Material UI
+
+## Project Structure
+
+```text
+.
+|-- lib/                # Flutter source code
+|-- assets/             # Images, icons, fonts, and static assets
+|-- test/               # Unit/widget tests when available
+|-- pubspec.yaml        # Flutter dependencies and assets
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/admin_master_responsive.git
+cd admin_master_responsive
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Add dashboard screenshots before pinning or sharing this repository.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```md
+![Dashboard](docs/screenshots/dashboard.png)
+```
+
+## Notes
+
+- This project is UI-focused unless external services are configured.
+- Do not commit real API keys, credentials, or production environment files.
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
